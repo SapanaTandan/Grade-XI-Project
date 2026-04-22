@@ -1,1 +1,102 @@
+<html >
+<head>
 
+<title>Vastu</title>
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+    }
+
+    body {
+        background-image: url("https://images.unsplash.com/photo-1505693416388-ac5ce068fe85");
+        background-size: cover;
+        background-position: center;
+        height: 100vh;
+        color: white;
+    }
+
+  
+    .overlay {
+        background: rgba(0,0,0,0.6);
+        height: 100vh;
+        width: 100%;
+    }
+
+    
+    nav {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 20px 50px;
+        background: rgba(0,0,0,0.5);
+    }
+
+    .logo {
+        font-size: 28px;
+        font-weight: bold;
+        letter-spacing: 2px;
+    }
+
+    ul {
+        list-style: none;
+        display: flex;
+        gap: 30px;
+    }
+
+    ul li {
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    ul li:hover {
+        color: #f4c542;
+    }
+
+    .hero {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 80vh;
+        text-align: center;
+        flex-direction: column;
+    }
+
+    .hero h1 {
+        font-size: 60px;
+        letter-spacing: 5px;
+    }
+
+    .hero p {
+        margin-top: 10px;
+        font-size: 18px;
+        max-width: 600px;
+    }
+</style>
+
+</head>
+
+<body>
+<div class="overlay">
+
+    <nav>
+        <div class="logo">VASTUS</div>
+        <ul>
+            <li>Home</li>
+            <li>Kitchen</li>
+            <li>Living Room</li>
+            <li>Bedroom</li>
+        </ul>
+    </nav>
+
+    <div class="hero">
+        <h1>VASTUS</h1>
+        <p>Designing modern architectural spaces that blend comfort, elegance, and functionality for every corner of your home.</p>
+    </div>
+
+</div>
+</body>
+</html>
